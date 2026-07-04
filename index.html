@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AVOHOU Chédji Sergio Rosaire — Géomatique, SIG & Télédétection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="entete">
+  <p class="entete-nom">AVOHOU C. S. Rosaire</p>
+
+  <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="menu-principal">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav aria-label="Navigation principale">
+    <ul id="menu-principal">
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="titre-hero">
+    <div class="hero-fond" aria-hidden="true">
+      <svg viewBox="0 0 800 600" preserveAspectRatio="none">
+        <path d="M-20,120 C150,60 300,180 480,110 C620,60 750,140 830,90" />
+        <path d="M-20,220 C160,170 320,270 500,210 C630,170 740,240 830,190" />
+        <path d="M-20,320 C170,280 330,360 510,310 C640,280 730,340 830,300" />
+        <path d="M-20,420 C180,390 340,450 520,410 C650,390 720,440 830,410" />
+      </svg>
+    </div>
+
+    <div class="hero-portrait">
+      <img src="D:\Formation\OIF\6\NOM_Prénom_ProjetFinal_Semaine6\photo-profil.jpg" alt="Photo de profil de AVOHOU Chédji Sergio Rosaire" class="placeholder-photo">
+    </div>
+
+    <div class="hero-texte">
+      <p class="eyebrow">Géomatique — SIG — Télédétection</p>
+      <h1 id="titre-hero">AVOHOU Chédji Sergio Rosaire</h1>
+      <p class="hero-accroche">Trois ans de terrain entre relevés phytosociologiques et collecte de données socio-économiques, et un Master en cours à l'AFRIGIST pour approfondir l'analyse d'image satellite.</p>
+      <a href="#projets" class="btn-principal">Voir mes projets</a>
+    </div>
+  </section>
+
+  <!-- A PROPOS -->
+  <section id="apropos" class="section-apropos" aria-labelledby="titre-apropos">
+    <p class="eyebrow">01 — Parcours</p>
+    <h2 id="titre-apropos">À propos</h2>
+
+    <div class="grille-apropos">
+
+      <div class="texte-apropos">
+        <p>Mon parcours part de la géographie et de l'aménagement du territoire à l'Université d'Abomey-Calavi, avant de bifurquer vers la géomatique en licence, puis vers l'analyse spatiale en master, à l'AFRIGIST.</p>
+
+        <p>Depuis 2022, je suis assistant de recherche junior au LaCarto (UAC) : formation des stagiaires aux techniques de collecte cartographique, conception d'outils de saisie phytosociologique, enquêtes de terrain sur la biodiversité végétale. En avril 2023, j'ai travaillé comme consultant pour VINCI Énergie sur le projet PADSBEE, en charge de la collecte de données socio-économiques et GPS auprès des personnes affectées par le projet, et de l'animation de consultations publiques.</p>
+      </div>
+
+      <div class="bloc-formation">
+        <h3>Formation académique</h3>
+        <ul class="liste-formation">
+          <li>
+            <span class="periode">2024 – 2026</span>
+            <span class="intitule">MSc Sciences de l'Information Géographique</span>
+            <span class="etablissement">AFRIGIST, Nigéria</span>
+          </li>
+          <li>
+            <span class="periode">2021 – 2023</span>
+            <span class="intitule">Licence Géomatique</span>
+            <span class="etablissement">Université d'Abomey-Calavi</span>
+          </li>
+          <li>
+            <span class="periode">2020 – 2021</span>
+            <span class="intitule">Bac+2 Géographie et Aménagement du Territoire</span>
+            <span class="etablissement">Université d'Abomey-Calavi</span>
+          </li>
+          <li>
+            <span class="periode">2019</span>
+            <span class="intitule">Baccalauréat, Série A2</span>
+            <span class="etablissement">CEG 5 Bohicon</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMPETENCES -->
+  <section id="competences" class="section-competences" aria-labelledby="titre-competences">
+    <p class="eyebrow">02 — Compétences</p>
+    <h2 id="titre-competences">Compétences</h2>
+
+    <div class="grille-competences">
+
+      <article class="carte-competence">
+        <h3>SIG &amp; cartographie</h3>
+        <ul>
+          <li>ArcGIS 10.8 &amp; ArcGIS Pro</li>
+          <li>QGIS</li>
+          <li>SuperMap</li>
+        </ul>
+      </article>
+
+      <article class="carte-competence">
+        <h3>Télédétection &amp; imagerie</h3>
+        <ul>
+          <li>ENVI 5.1</li>
+          <li>IDRISI</li>
+          <li>Pix4Dmapper (drones)</li>
+        </ul>
+      </article>
+
+      <article class="carte-competence">
+        <h3>Collecte de terrain</h3>
+        <ul>
+          <li>GPS, QField</li>
+          <li>KoboToolbox, XLSForms</li>
+          <li>Locus Map, OSMTracker</li>
+        </ul>
+      </article>
+
+      <article class="carte-competence">
+        <h3>Analyse &amp; reporting</h3>
+        <ul>
+          <li>R</li>
+          <li>Excel avancé</li>
+          <li>Power BI</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets" class="section-projets" aria-labelledby="titre-projets">
+    <p class="eyebrow">03 — Projets</p>
+    <h2 id="titre-projets">Projets</h2>
+
+    <div class="grille-projets">
+
+      <article class="carte-projet">
+        <div class="placeholder-visuel" role="img" aria-label="Visuel du projet à ajouter">Visuel à ajouter</div>
+        <div class="contenu-carte">
+          <h3>Classification de l'occupation du sol — Cotonou</h3>
+          <p>Mémoire de Master en télédétection : classification de l'occupation du sol de la ville de Cotonou, avec validation terrain.</p>
+        </div>
+      </article>
+
+      <article class="carte-projet">
+        <div class="placeholder-visuel" role="img" aria-label="Visuel du projet à ajouter">Visuel à ajouter</div>
+        <div class="contenu-carte">
+          <h3>Plan d'Action de Réinstallation — PADSBEE</h3>
+          <p>Consultant pour VINCI Énergie : collecte de données socio-économiques et GPS auprès des personnes affectées par le projet, animation de consultations publiques.</p>
+        </div>
+      </article>
+
+      <article class="carte-projet">
+        <div class="placeholder-visuel" role="img" aria-label="Visuel du projet à ajouter">Visuel à ajouter</div>
+        <div class="contenu-carte">
+          <h3>Biodiversité végétale — LaCarto</h3>
+          <p>Enquêtes de terrain et outils de collecte de données phytosociologiques, formation de stagiaires aux techniques de spatialisation.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-contact" aria-labelledby="titre-contact">
+    <p class="eyebrow">04 — Contact</p>
+    <h2 id="titre-contact">Contact</h2>
+
+    <div class="grille-contact">
+
+      <div class="coordonnees">
+        <p><span>E-mail</span><a href="mailto:avohourosaire@afrigist.org">avohourosaire@afrigist.org</a></p>
+        <p><span>Téléphone</span>+229 01 96 83 51 28 / +229 01 60 34 99 66</p>
+        <p><span>Localisation</span>Abomey-Calavi, Bénin</p>
+      </div>
+
+      <form id="formulaire-contact" novalidate>
+
+        <div class="champ">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" required>
+          <p class="message-erreur" id="erreur-nom"></p>
+        </div>
+
+        <div class="champ">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" required>
+          <p class="message-erreur" id="erreur-email"></p>
+        </div>
+
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="message-erreur" id="erreur-message"></p>
+        </div>
+
+        <div id="statut-formulaire" role="alert"></div>
+
+        <button type="submit">Envoyer le message</button>
+      </form>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>AVOHOU Chédji Sergio Rosaire — Géomatique / SIG / Télédétection</p>
+  <ul>
+    <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="mailto:avohourosaire@afrigist.org">E-mail</a></li>
+    <li><a href="#apropos">À propos</a></li>
+  </ul>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
